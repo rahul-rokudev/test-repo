@@ -1,2 +1,3 @@
 now file 3
 cls
+new text
